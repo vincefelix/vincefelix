@@ -50,7 +50,7 @@
 ## 📌 Projets phares
 
 - **[Serveur HTTP Rust](#)** — REST API sécurisée, gestion des uploads, cookies, CGI, directory listing  
-- **[GraphQL Profile](#)** — API avec authentification JWT, 300+ audits générés  
+- **[GraphQL Profile](#)** — API avec authentification JWT  
 - **[Smart Road](#)** — Simulation Rust/SDL2 d’intersections intelligentes pour véhicules autonomes  
 - **[Social Network](#)** — Go + React, WebSockets temps réel, Docker, 50+ utilisateurs simultanés  
 - **[Net-Cat](#)** — Chat multi-clients en Go avec goroutines et persistance des données  
